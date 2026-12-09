@@ -6,6 +6,11 @@ I currently work in applied R&D at SENAI-RS, on IoT and agricultural robots: bac
 
 Most of my work code is private.
 
-**Stack:** Python · FastAPI · C#/.NET · PostgreSQL · SQL Server · Docker · RabbitMQ · MQTT
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,postgres,docker,rabbitmq,gcp,linux,git" alt="Python, FastAPI, C#, .NET, PostgreSQL, Docker, RabbitMQ, Google Cloud, Linux, Git" />
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/nathanwag/) · [nwkaue1@gmail.com](mailto:nwkaue1@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/nathanwag/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nwkaue1@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
