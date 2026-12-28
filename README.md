@@ -1,13 +1,13 @@
 ### Hi, I'm Nathan
 
-Backend software engineer in Brazil, working mostly with Python, C#/.NET and distributed systems.
+Backend and full stack engineer in Brazil. I work mostly with Python and FastAPI, plus C#/.NET and Vue.js.
 
-I currently work in applied R&D at SENAI-RS, on IoT and agricultural robots: backend services, messaging and device integration. Before that I built industrial web systems (MES and CRM) in C#/.NET and SQL Server at Newgraph. I'm first author of a paper on protocol converters that let robots on ROS 2, MAVLink and RabbitMQ share data (ICPA 2026).
+I currently work in applied R&D at SENAI-RS, on IoT, agricultural robots and computer vision for drones: backend services, messaging, device integration and the web dashboard. Before that, at Newprod, I built a CRM from scratch and maintained a MES for industrial clients, in C#/.NET and SQL Server. I'm the lead author of a paper on protocol converters that let robots on ROS 2, MAVLink and RabbitMQ share data (ICPA 2026).
 
 Most of my work code is private.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,postgres,docker,rabbitmq,gcp,linux,git" alt="Python, FastAPI, C#, .NET, PostgreSQL, Docker, RabbitMQ, Google Cloud, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,vue,postgres,docker,rabbitmq,gcp,linux,git" alt="Python, FastAPI, C#, .NET, Vue.js, PostgreSQL, Docker, RabbitMQ, Google Cloud, Linux, Git" />
 </p>
 
 <p align="left">
